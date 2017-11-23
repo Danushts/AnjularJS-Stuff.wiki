@@ -26,7 +26,7 @@ The HTTP GET method is used to **read** (or retrieve) a representation of a reso
 
 **Specific Item (e.g. /customers/{id}) :** 200 (OK), single customer.404 (Not Found), if ID not found or invalid.
 
-2. **# **POST - Create**
+# 2. **POST - Create**
 
 The POST verb is most-often utilized to **create** new resources.
 
@@ -36,7 +36,7 @@ The POST verb is most-often utilized to **create** new resources.
 
 **Specific Item (e.g. /customers/{id}) :** 404 (Not Found), 409 (Conflict) if resource already exists..
 
-3. # **PUT - Update/Replace**
+# 3.**PUT - Update/Replace**
 
 PUT is most-often utilized for **update** capabilities, PUT-ing to a known resource URI with the request body containing the newly-updated representation of the original resource.
 
