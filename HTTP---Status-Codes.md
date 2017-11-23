@@ -4,15 +4,15 @@ The Status-Code element in a server response is a 3-digit integer where the firs
 
 It means the request has been received and the process is continuing.
 
-   1. **100** (Continue) -  Only a part of the request has been received by the server, but as long as it has not been rejected, the client should continue with the request. 
+   ### 1. **100** (Continue) -  Only a part of the request has been received by the server, but as long as it has not been rejected, the client should continue with the request.
 
-   2. **101** Switching Protocols - The server switches protocol.
+###    2. **101** Switching Protocols - The server switches protocol.
 
 ### 2xx: Successful
 
 It means the action was successfully received, understood, and accepted.
 
-   1. **200** OK - The request is OK.
+   ### 1. **200** OK - The request is OK.
 
    2. **201** Created - The request is complete, and a new resource is created .
 
@@ -51,15 +51,15 @@ It means further action must be taken in order to complete the request.
 
 It means the request contains incorrect syntax or cannot be fulfilled.
 
-   1. **400** Bad Request - The server did not understand the request.
+   ### 1. **400** Bad Request - The server did not understand the request.
 
-   2. **401** Unauthorized - The requested page needs a username and a password.
+   ### 2. **401** Unauthorized - The requested page needs a username and a password.
 
    3. **402** Payment Required - You can not use this code yet.
 
-   4. **403** Forbidden - Access is forbidden ( Means: not allowed ) to the requested page.
+   ### 4. **403** Forbidden - Access is forbidden ( Means: not allowed ) to the requested page.
  
-   5. **404** Not Found - The server can not find the requested page.
+   ### 5. **404** Not Found - The server can not find the requested page.
 
    6. **405** Method Not Allowed - The method specified in the request is not allowed.
 
@@ -67,7 +67,7 @@ It means the request contains incorrect syntax or cannot be fulfilled.
 
    8. **407** Proxy Authentication Required - You must authenticate with a proxy server before this request can be served.
 
-   9. **408** Request Timeout - The request took longer than the server was prepared to wait.
+   ### 9. **408** Request Timeout - The request took longer than the server was prepared to wait.
 
    10. **409** Conflict - The request could not be completed because of a conflict.
 
@@ -91,15 +91,15 @@ It means the request contains incorrect syntax or cannot be fulfilled.
 
 It means the server failed to fulfill an apparently valid request.
 
-   1. **500** Internal Server Error - The request was not completed. The server met an unexpected condition.
+   ### 1. **500** Internal Server Error - The request was not completed. The server met an unexpected condition.
 
    2. **501** Not Implemented - The request was not completed. The server did not support the functionality required.
 
-   3. **502** Bad Gateway- The request was not completed. The server received an invalid response from the upstream server.
+   ### 3. **502** Bad Gateway- The request was not completed. The server received an invalid response from the upstream server.
 
    4. **503** Service Unavailable - The request was not completed. The server is temporarily overloading or down.
  
-   5. **504** Gateway Timeout - The gateway has timed out.
+   ### 5. **504** Gateway Timeout - The gateway has timed out.
 
-   6. **505** HTTP Version Not Supported - The server does not support the "http protocol" version.
+   ### 6. **505** HTTP Version Not Supported - The server does not support the "http protocol" version.
  
