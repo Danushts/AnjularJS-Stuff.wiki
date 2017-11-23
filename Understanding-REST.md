@@ -16,7 +16,7 @@
 
 Use HTTP methods to map CRUD (create, retrieve, update, delete) operations to HTTP requests.
 
-1. **GET**
+1. **GET - Read **
 
 The HTTP GET method is used to **read** (or retrieve) a representation of a resource. 
 
@@ -26,4 +26,23 @@ The HTTP GET method is used to **read** (or retrieve) a representation of a reso
 
 **Specific Item (e.g. /customers/{id}) :** 200 (OK), single customer.404 (Not Found), if ID not found or invalid.
 
+2. **POST - Create **
+
+The POST verb is most-often utilized to **create** new resources.
+
+**Syntax :** POST /addresses
+
+**Entire Collection (e.g. /customers) :** 201 (Created), 'Location' header with link to /customers/{id} containing new ID.
+
+**Specific Item (e.g. /customers/{id}) :** 404 (Not Found), 409 (Conflict) if resource already exists..
+
+3. **PUT - Update/Replace**
+
+PUT is most-often utilized for **update** capabilities, PUT-ing to a known resource URI with the request body containing the newly-updated representation of the original resource.
+
+**Syntax:** PUT /addresses/1 (Modify the address with an ID of 1:)
+
+**Entire Collection (e.g. /customers) :** 405 (Method Not Allowed), unless you want to update/replace every resource in the entire collection.
+
+**Specific Item (e.g. /customers/{id}) :** 200 (OK) or 204 (No Content). 404 (Not Found), if ID not found or invalid.
 
